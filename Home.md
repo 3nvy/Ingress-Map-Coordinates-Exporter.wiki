@@ -1,6 +1,6 @@
 # Installation Plugin
 
-[Desktop](/Install-Plugin-(Desktop))
+[Desktop](/3nvy/Ingress-Map-Coordinates-Exporter/wiki/Install-Plugin-(Desktop))
 
 [Mobile Android](/Install-Plugin-(Mobile---Android))
 

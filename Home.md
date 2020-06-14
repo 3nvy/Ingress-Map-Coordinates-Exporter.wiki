@@ -6,4 +6,4 @@
 
 # Extract Coordinates
 
-[Mobile](Export-Coordinates-(Mobile))
+[Mobile](/3nvy/ingress-coords-exporter/-/wikis/Export-Coordinates-(Mobile))
